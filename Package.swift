@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "shareid_sdk_ios",
-            url: "https://repository.shareid.net/repository/raw-hosted/bind2/iOS/2.8.4/shareid_sdk_ios.zip",
-            checksum: "700bf1f85c6365a9222eb56a4098615eea6323ce08dd65140ee74792189d78c7"
+            url: "https://repository.shareid.net/repository/raw-hosted/bind2/iOS/2.8.5/shareid_sdk_ios.zip",
+            checksum: "dbf4742586b81ee8d52b8e888c22174ee4dc9c9ca91148f6de4040804efa3775"
         ),
         .target(
             name: "ShareID",
